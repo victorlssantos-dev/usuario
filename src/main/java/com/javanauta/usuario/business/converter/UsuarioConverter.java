@@ -33,12 +33,12 @@ public class UsuarioConverter {
         List<Endereco> enderecos = new ArrayList<>();
 
         for (EnderecoDTO enderecoDTO : enderecoDTOS) {
-            enderecos.add(paraEnderecoDTO(enderecoDTO));
+            enderecos.add(paraEndereco(enderecoDTO));
         }
         return enderecos;
     }
 
-    public Endereco paraEnderecoDTO(EnderecoDTO enderecoDTO) {
+    public Endereco paraEndereco(EnderecoDTO enderecoDTO) {
         return Endereco.builder()
                 .rua(enderecoDTO.getRua())
                 .cep(enderecoDTO.getCep())
@@ -56,12 +56,12 @@ public class UsuarioConverter {
         List<Telefone> telefones = new ArrayList<>();
 
         for (TelefoneDTO telefoneDTO : telefoneDTOS) {
-            telefones.add(paraTelefoneDTO(telefoneDTO));
+            telefones.add(paraTelefone(telefoneDTO));
         }
         return telefones;
     }
 
-    public Telefone paraTelefoneDTO(TelefoneDTO telefoneDTO) {
+    public Telefone paraTelefone(TelefoneDTO telefoneDTO) {
         return Telefone.builder()
                 .numero(telefoneDTO.getNumero())
                 .ddd(telefoneDTO.getDdd())
