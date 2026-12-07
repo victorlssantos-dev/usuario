@@ -18,8 +18,10 @@ public class UsuarioService {
     private final UsuarioConverter usuarioConverter;
 
     public UsuarioDTO salvaUsuario(UsuarioDTO usuarioDTO) {
+        verificaEmail(usuarioDTO.getEmail());
         Usuario usuario = usuarioConverter.paraUsuario(usuarioDTO);
-        usuario = usuarioRepository.save(usuario);
+        usuarioDTO.setSenha(passwordEncoder.encode(usuarioDTO.getSenha()));
+        usuario = usuarioRepository.save(usuario); 
         return usuarioConverter.paraUsuarioDTO(usuario);
     }
 
