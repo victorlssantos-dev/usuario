@@ -43,6 +43,7 @@ public class UsuarioConverter {
                 .rua(enderecoDTO.getRua())
                 .cep(enderecoDTO.getCep())
                 .complemento(enderecoDTO.getComplemento())
+                .numero(enderecoDTO.getNumero())
                 .estado(enderecoDTO.getEstado())
                 .cidade(enderecoDTO.getCidade())
                 .build();
@@ -98,6 +99,7 @@ public class UsuarioConverter {
                 .rua(enderecoDTO.getRua())
                 .cep(enderecoDTO.getCep())
                 .complemento(enderecoDTO.getComplemento())
+                .numero(enderecoDTO.getNumero())
                 .estado(enderecoDTO.getEstado())
                 .cidade(enderecoDTO.getCidade())
                 .build();
