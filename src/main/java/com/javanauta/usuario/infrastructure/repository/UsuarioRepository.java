@@ -1,5 +1,6 @@
 package com.javanauta.usuario.infrastructure.repository;
 
+import com.javanauta.usuario.business.dtos.UsuarioDTO;
 import com.javanauta.usuario.infrastructure.entity.Usuario;
 import jakarta.transaction.Transactional;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -15,4 +16,5 @@ public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
 
     @Transactional
     void deleteByEmail (String email);
+
 }
